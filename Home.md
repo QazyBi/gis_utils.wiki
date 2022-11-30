@@ -8,6 +8,8 @@ WIP:
     function receives a sentinel2 folderpath and channel index and returns metadata of that channel
 - [ ] `read_geom_as_array(geom_file, ref_file) -> np.array`
 
+- [ ] `make_inf(raster_folder, channels, aoi_file=None)`
+- [ ] `cut_by_aoi(raster_folder, channels, aoi_file)`
 
 wanna make it more as a pipeline of functions
 
