@@ -11,6 +11,14 @@ WIP:
 - [ ] `make_inf(raster_folder, channels, aoi_file=None)`
 - [ ] `cut_by_aoi(raster_folder, channels, aoi_file)`
 
+
+
+
 wanna make it more as a pipeline of functions
 
 https://stackoverflow.com/questions/45434948/pipeline-of-functions-scala
+
+
+FAQ:
+copy data from one server to another:
+ use scp
