@@ -10,7 +10,8 @@ WIP:
 
 - [ ] `make_inf(raster_folder, channels, aoi_file=None)`
 - [ ] `cut_by_aoi(raster_folder, channels, aoi_file)`
-
+- [x] `download_from_minio` threaded downloading
+- [ ] integration of `lovely_tensors` to the pipeline. Tensor statistics will be logged, printed channel info, histograms, percentiles etc. (https://pypi.org/project/lovely-tensors/0.1.6/)
 
 
 
